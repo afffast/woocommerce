@@ -1,5 +1,10 @@
 <p align="center">
-  <a href="https://afffast.com"><img src="wordpress-org/icon-256x256.png" alt="AffFast" width="72" height="72"></a>
+  <a href="https://afffast.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.afffast.com/brand/afffast-logo-dark.svg">
+      <img src="https://www.afffast.com/brand/afffast-logo.svg" alt="AffFast" width="260" height="60">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">AffFast for WooCommerce</h1>
