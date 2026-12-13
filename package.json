@@ -2,11 +2,11 @@
   "name": "afffast-woocommerce",
   "version": "0.1.0",
   "private": true,
-  "description": "The checks and the zip build of the AffFast WooCommerce plugin. The tests need PHP 8.1 or later and Composer.",
+  "description": "The checks and the zip build of the AffFast WooCommerce plugin. The tests need PHP 8.2 or later, Composer and Node 20 or later.",
   "license": "GPL-2.0-or-later",
   "scripts": {
     "build": "bash bin/build-zip.sh",
     "lint": "composer --working-dir=afffast lint",
-    "test": "composer --working-dir=afffast install --no-interaction --quiet && composer --working-dir=afffast test && node --test test/"
+    "test": "composer --working-dir=afffast install --no-interaction --quiet && composer --working-dir=afffast test && node --test 'test/*.test.mjs'"
   }
 }

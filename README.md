@@ -63,7 +63,7 @@ npm run lint    # php -l on each PHP file
 npm run build   # writes dist/afffast.zip
 ```
 
-The tests need PHP 8.1 or later, Composer and Node 20 or later.
+The plugin runs on PHP 8.1 or later. The tests need PHP 8.2 or later (PHPUnit 11), Composer and Node 20 or later.
 
 ```text
 afffast/          The plugin (the zip has afffast.php, uninstall.php, readme.txt, src/ and assets/)
