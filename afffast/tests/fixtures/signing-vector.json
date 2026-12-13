@@ -1,0 +1,7 @@
+{
+  "body": "{\n  \"type\": \"order.created\",\n  \"data\": {\n    \"order_id\": \"1001\",\n    \"click_id\": \"K3fQ9xZa-0VxQm3a8KfZ2\",\n    \"occurred_at\": \"2026-12-10T12:00:00Z\",\n    \"currency\": \"EUR\",\n    \"amount\": \"129.95\",\n    \"coupon\": \"WINTER10\",\n    \"items\": [\n      { \"sku\": \"A-1\", \"quantity\": 1, \"amount\": \"99.95\" },\n      { \"sku\": \"B-2\", \"quantity\": 2, \"amount\": \"30.00\" }\n    ],\n    \"test\": false\n  }\n}\n",
+  "id": "msg_2Kq9Zr7Vd1Lm4Ns8Xc3Bw",
+  "secret": "whsec_dGVzdC1zZWNyZXQtZm9yLWRpcmVjdC1wcm9ncmFtcyE=",
+  "signature": "v1,T/zz6ZflZbU6cZdU/9Svu1W07c+eGMdCKVUqGZTDq5M=",
+  "timestamp": "1796904000"
+}
